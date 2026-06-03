@@ -1,0 +1,24 @@
+📁 (root of your GitHub repo)
+├── discloud.config
+├── package.json
+├── src/
+│   ├── index.js
+│   ├── deploy-commands.js
+│   ├── schema/
+│   │   ├── troops.js
+│   │   └── targets.js
+│   ├── lib/
+│   │   ├── db.js
+│   │   ├── logger.js
+│   │   ├── troops.js
+│   │   └── targets.js
+│   └── commands/
+│       ├── produce.js
+│       ├── loss.js
+│       ├── mytroops.js
+│       ├── alliance.js
+│       ├── history.js
+│       ├── leaderboard.js
+│       ├── target.js
+│       ├── readiness.js
+│       └── reset.js
